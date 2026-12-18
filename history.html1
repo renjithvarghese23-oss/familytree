@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ml" data-lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kandamthottukara family history</title>
+<meta name="claude:search" content="The written history of a Kerala family, told generation by generation from the oldest known couple to today, with a timeline, the family's home village, how the family names and initials work, and a list of things still to find out. Looks like a family heritage book or vamshavali chronicle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Noto+Sans+Malayalam:wght@400;600;800&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f5ef;--ink:#1b2620;--mute:#5d6a62;--card:#fff;--line:#d8d2c2;--deep:#1f4d3a;--gold:#c9952a;--soft:#efe9da}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1714;--ink:#e9efe9;--mute:#a1b1a7;--card:#16221c;--line:#2f4339;--soft:#18261f}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 'Noto Serif',Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(28px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+header{position:relative;color:#fff;background:#10283a url(bg.webp) center bottom/cover no-repeat;min-height:clamp(420px,62vh,600px);display:flex;align-items:flex-start;padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem)!important}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,22,30,.7) 0%,rgba(8,22,30,.4) 45%,rgba(8,22,30,.05) 75%)}
+header .wrap{position:relative;text-align:center;width:100%}
+.nav{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:max(16px,env(safe-area-inset-right,0px));z-index:3}
+.navbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;text-decoration:none;font:600 15px/1 'Noto Sans Malayalam',Manrope,system-ui,sans-serif;backdrop-filter:blur(4px)}
+.navbtn:hover{background:rgba(255,255,255,.24)}
+.navbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.kicker{font:600 15px Manrope,system-ui,sans-serif;color:#f0c55a;margin:28px 0 6px}
+h1{font:800 clamp(38px,7vw,72px)/1.12 'Noto Sans Malayalam',Manrope,sans-serif;margin:0;text-shadow:0 2px 14px #0007}
+.sub{font:800 clamp(20px,3vw,28px)/1.2 Manrope,system-ui,sans-serif;color:#f0c55a;margin:6px 0 14px;text-shadow:0 2px 10px #0006}
+header p{max-width:56ch;margin:0 auto;color:#e8efe9;text-shadow:0 2px 10px #0008}
+h2{font:800 clamp(26px,4vw,36px)/1.15 Manrope,system-ui,sans-serif;margin:0 0 4px;color:var(--deep)}
+@media(prefers-color-scheme:dark){h2{color:#8fd1ad}}
+.ml{font:600 16px 'Noto Sans Malayalam',sans-serif;color:var(--gold);margin:0 0 16px}
+h3{font:800 20px/1.3 Manrope,system-ui,sans-serif;margin:28px 0 6px}
+p{margin:0 0 14px}
+.lead{font-size:19px}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.scroll a{flex:none;font:600 14px Manrope,sans-serif;color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;border:1px solid var(--line);min-height:36px;display:inline-flex;align-items:center}
+.scroll a:hover{border-color:var(--deep)}
+section{border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:var(--soft)}
+html{scroll-padding-top:70px}
+.gen{display:grid;grid-template-columns:88px minmax(0,1fr);gap:18px;margin-top:22px}
+.yr{font:800 15px Manrope,sans-serif;color:var(--gold);text-align:right;padding-top:4px}
+.rail{border-left:3px solid var(--line);padding-left:20px;position:relative}
+.rail::before{content:"";position:absolute;left:-9px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--deep);border:3px solid var(--bg)}
+.people{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px;padding:0;list-style:none}
+.people li{font:600 14px Manrope,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.people li span{color:var(--mute);font-weight:400}
+.note{font:14px/1.6 Manrope,sans-serif;color:var(--mute);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:12px 14px;margin:18px 0}
+.initials{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:16px 0}
+.initials div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.initials b{display:block;font:800 26px Manrope,sans-serif;color:var(--deep)}
+@media(prefers-color-scheme:dark){.initials b{color:#8fd1ad}}
+.initials span{font:14px/1.5 Manrope,sans-serif;color:var(--mute)}
+ul.todo{padding-left:20px;font-family:Manrope,sans-serif;font-size:16px}
+ul.todo li{margin:6px 0}
+footer{font:14px Manrope,sans-serif;color:var(--mute)}
+@media(max-width:560px){.gen{grid-template-columns:minmax(0,1fr)}.yr{text-align:left}}
+@media(prefers-reduced-motion:no-preference){header .wrap>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}header .wrap>*:nth-child(2){animation-delay:.1s}header .wrap>*:nth-child(3){animation-delay:.2s}header .wrap>*:nth-child(4){animation-delay:.3s}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+
+[data-l]{display:none}
+html[data-lang=ml] [data-l=ml],html[data-lang=en] [data-l=en]{display:revert}
+html[data-lang=ml] body{font-family:'Noto Sans Malayalam','Noto Serif',sans-serif;line-height:1.85}
+html[data-lang=ml] .lead{font-size:18px}
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.45);border-radius:999px;overflow:hidden;margin-right:8px;background:rgba(255,255,255,.12);backdrop-filter:blur(4px)}
+.lang button{all:unset;cursor:pointer;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;color:#fff;font:600 15px 'Noto Sans Malayalam',Manrope,sans-serif}
+.lang button[aria-pressed=true]{background:#fff;color:#1f4d3a}
+.lang button:focus-visible{outline:3px solid #c9952a;outline-offset:-3px}
+.nav{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+.credit{margin-top:6px;font-size:13px;opacity:.85}
+
+.wrap.wide{max-width:1080px}
+.home{background:linear-gradient(180deg,var(--soft),var(--bg))!important}
+.eyebrow{font:800 13px Manrope,'Noto Sans Malayalam',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.home .lead{max-width:62ch}
+.homegrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:start;margin:22px 0}
+@media(max-width:760px){.homegrid{grid-template-columns:minmax(0,1fr)}}
+.mapcard{margin:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 10px 30px #1f4d3a14}
+.mapcard figcaption{font:13px/1.5 Manrope,'Noto Sans Malayalam',sans-serif;color:var(--mute);padding:8px 6px 2px}
+.map{width:100%;height:auto;display:block;border-radius:14px}
+.map text{font-family:Manrope,'Noto Sans Malayalam',sans-serif}
+.map .home{font-size:20px;font-weight:800;fill:#1f4d3a}
+.map .pl{font-size:15px;font-weight:800;fill:#3d2f12}
+.map .who{font-size:12px;fill:#5d6a62}
+.map .ref{font-size:12px;fill:#7b867f}
+.map .rv{font-size:13px;font-style:italic;fill:#3b86a8;font-weight:600}
+.map .far{font-size:12px;fill:#5d6a62}
+.map .link{fill:none;stroke:#c9952a;stroke-width:1.6;stroke-dasharray:4 5;opacity:.8}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.facts dt{font:600 12px Manrope,'Noto Sans Malayalam',sans-serif;color:var(--mute)}
+.facts dd{margin:2px 0 0;font:800 18px Manrope,'Noto Sans Malayalam',sans-serif;color:var(--deep)}
+@media(prefers-color-scheme:dark){.facts dd{color:#8fd1ad}}
+.side p{font-size:16px}
+.land{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.tile svg{width:48px;height:48px;flex:none}
+.tile b{display:block}
+.tile span{display:block;line-height:1.5}
+.tile b{font:800 16px Manrope,'Noto Sans Malayalam',sans-serif}
+.tile span{font:14px/1.5 Manrope,'Noto Sans Malayalam',sans-serif;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){.map .link{animation:dash 30s linear infinite}@keyframes dash{to{stroke-dashoffset:-300}}}
+.heritage{display:flex;align-items:flex-start;gap:clamp(14px,3vw,28px);background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:20px;padding:clamp(18px,3vw,30px);margin:0 0 22px;box-shadow:0 10px 30px #1f4d3a10}
+.heritage .cross{width:clamp(34px,5vw,52px);height:auto;flex:none;margin-top:4px}
+.heritage h3{font:800 clamp(20px,2.6vw,26px)/1.3 Manrope,'Noto Sans Malayalam',sans-serif;margin:0 0 10px;color:var(--deep)}
+@media(prefers-color-scheme:dark){.heritage h3{color:#8fd1ad}}
+.heritage p{font-size:16.5px}
+.names{list-style:none;padding:0;margin:6px 0 16px;display:grid;gap:8px}
+.names li{background:var(--soft);border-radius:12px;padding:10px 14px}
+.names b{display:block;font:800 16px Manrope,'Noto Sans Malayalam',sans-serif;color:var(--gold)}
+.names span{font:14.5px/1.55 Manrope,'Noto Sans Malayalam',sans-serif;color:var(--mute)}
+@media(max-width:560px){.heritage{flex-direction:column}}
+.church{background:var(--soft);border-radius:14px;padding:14px 16px;border-left:4px solid var(--deep)}
+.church b{display:block;font:800 16px Manrope,'Noto Sans Malayalam',sans-serif;color:var(--deep);margin-bottom:4px}
+</style>
+<script>try{var l=localStorage.getItem("fhlang");if(l==="en"||l==="ml"){document.documentElement.dataset.lang=l;document.documentElement.lang=l}}catch(e){}</script>
+</head>
+<body>
+<header class="band">
+<div class="nav"><div class="lang" role="group" aria-label="Language"><button type="button" id="b-ml" aria-pressed="true">മലയാളം</button><button type="button" id="b-en" aria-pressed="false">English</button></div><a class="navbtn" href="index.html"><span data-l="ml">← ഫാമിലി ട്രീ</span><span data-l="en">← Family tree</span></a></div>
+<div class="wrap">
+<div class="kicker"><span data-l="ml">കുടുംബ ചരിത്രം</span><span data-l="en">Family history</span></div>
+<h1>കണ്ടംതോട്ടുകര</h1>
+<div class="sub"><span data-l="ml" style="font-family:'Noto Sans Malayalam',sans-serif">കണ്ടംതോട്ടുകര കുടുംബത്തിന്റെ കഥ</span><span data-l="en">The story of the Kandamthottukara family</span></div>
+<p><span data-l="ml">പൂവത്തൂരിലെ പാടങ്ങൾക്ക് നടുവിലുള്ള ഒരു വീട്ടിൽ നിന്ന് കേരളത്തിലും പുറത്തുമുള്ള വീടുകളിലേക്ക് അഞ്ച് തലമുറകൾ.</span><span data-l="en">Five generations, from a house among the paddy fields of Poovathoor to homes across Kerala and beyond.</span></p>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#home"><span data-l="ml">നമ്മുടെ നാട്</span><span data-l="en">Our home</span></a><a href="#names"><span data-l="ml">നമ്മുടെ പേരുകൾ</span><span data-l="en">Our names</span></a><a href="#g1"><span data-l="ml">ഒന്നാം തലമുറ</span><span data-l="en">Generation 1</span></a><a href="#g2"><span data-l="ml">രണ്ടാം തലമുറ</span><span data-l="en">Generation 2</span></a><a href="#g3"><span data-l="ml">മൂന്നാം തലമുറ</span><span data-l="en">Generation 3</span></a><a href="#g4"><span data-l="ml">നാലാം തലമുറ</span><span data-l="en">Generation 4</span></a><a href="#g5"><span data-l="ml">അഞ്ചാം തലമുറ</span><span data-l="en">Generation 5</span></a><a href="#todo"><span data-l="ml">ഇനി അറിയേണ്ടത്</span><span data-l="en">Still to find</span></a>
+</nav>
+<main>
+<section id="home" class="band home"><div class="wrap wide">
+<div data-l="ml">
+<div class="eyebrow">കുടുംബത്തിന്റെ നാട്</div>
+<h2>നമ്മൾ എവിടെ നിന്ന്</h2>
+<p class="lead">കണ്ടംതോട്ടുകര കുടുംബത്തിന്റെ കുടുംബവീട് പത്തനംതിട്ട ജില്ലയിലെ തിരുവല്ല താലൂക്കിൽ, കോയിപ്രത്തിനടുത്തുള്ള <strong>പൂവത്തൂരിലാണ്</strong>. അവിടെ നിന്നാണ് കുടുംബം മധ്യതിരുവിതാംകൂറിലുടനീളം പടർന്നത്.</p>
+<div class="homegrid">
+<figure class="mapcard"><svg class="map" viewBox="0 0 600 440" role="img" aria-label="പൂവത്തൂരും കുടുംബകഥയിലെ സ്ഥലങ്ങളും കാണിക്കുന്ന ഏകദേശ ഭൂപടം"><defs><pattern id="pd" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7h14M7 0v14" stroke="#9cc58a" stroke-width="1" opacity=".55"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#c9952a" stop-opacity=".45"/><stop offset="1" stop-color="#c9952a" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="440" rx="18" fill="#eef3e4"/>
+<path d="M0 300 C80 280 120 330 200 320 S330 300 380 340 S520 400 600 380 V440 H0Z" fill="url(#pd)"/>
+<path d="M0 0 H600 V90 C520 70 470 120 400 95 S280 60 230 85 S90 70 0 100Z" fill="#dfe9cf"/>
+<g fill="#7fa86a" opacity=".55"><path d="M470 150 l9 -16 l9 16z"/><path d="M510 175 l9 -16 l9 16z"/><path d="M545 150 l9 -16 l9 16z"/><path d="M520 230 l9 -16 l9 16z"/><path d="M560 260 l9 -16 l9 16z"/><path d="M450 270 l9 -16 l9 16z"/><path d="M560 330 l9 -16 l9 16z"/><path d="M420 120 l9 -16 l9 16z"/><path d="M30 180 l9 -16 l9 16z"/><path d="M60 150 l9 -16 l9 16z"/><path d="M250 120 l9 -16 l9 16z"/><path d="M400 300 l9 -16 l9 16z"/></g><path class="river" d="M600 120 C560 125 520 128 480 137 S400 200 372 212 S330 226 300 226 S230 236 190 240 S120 222 90 226 S30 262 0 268" fill="none" stroke="#5aa7c9" stroke-width="7" stroke-linecap="round"/><text x="540" y="112" class="rv">പമ്പ</text><path d="M283 197 Q306.5 138 330 168" class="link"/><path d="M283 197 Q302.5 167 322 238" class="link"/><path d="M283 197 Q387.5 167 492 336" class="link"/><path d="M283 197 Q184.5 167 86 360" class="link"/><path d="M283 197 Q355.5 28 428 58" class="link"/><path d="M283 197 Q150 330 40 425" class="link"/><text x="14" y="420" class="far">← തിരുവനന്തപുരം (വിദ്വാൻ കെ. വി. ജോസഫ്)</text><circle cx="129" cy="122" r="3.5" fill="#8a958d"/><text x="136" y="126" class="ref">തിരുവല്ല</text><circle cx="190" cy="262" r="3.5" fill="#8a958d"/><text x="197" y="266" class="ref">ചെങ്ങന്നൂർ</text><circle cx="372" cy="206" r="3.5" fill="#8a958d"/><text x="380" y="224" class="ref">കോഴഞ്ചേരി</text><circle cx="283" cy="197" r="34" fill="url(#glow)"/><circle cx="283" cy="197" r="9" fill="#1f4d3a" stroke="#fff" stroke-width="3"/><path d="M275 183 l8 -8 l8 8z" fill="#b5462e"/><text x="269" y="193" text-anchor="end" class="home">പൂവത്തൂർ</text><text x="269" y="211" text-anchor="end" class="who">കുടുംബവീട് · തങ്കമ്മ</text><circle cx="330" cy="168" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="342" y="166" text-anchor="start" class="pl">കുറിയന്നൂർ</text><text x="342" y="182" text-anchor="start" class="who">ചിന്നമ്മ</text><circle cx="322" cy="238" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="334" y="236" text-anchor="start" class="pl">ആറന്മുള</text><text x="334" y="252" text-anchor="start" class="who">പൊന്നമ്മ</text><circle cx="492" cy="336" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="480" y="334" text-anchor="end" class="pl">പത്തനംതിട്ട</text><text x="480" y="350" text-anchor="end" class="who">പെണ്ണമ്മ</text><circle cx="86" cy="360" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="98" y="358" text-anchor="start" class="pl">മാവേലിക്കര</text><text x="98" y="374" text-anchor="start" class="who">സാറാമ്മ</text><circle cx="428" cy="58" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="416" y="56" text-anchor="end" class="pl">പെരുമ്പട്ടി</text><text x="416" y="72" text-anchor="end" class="who">കെ. എ. അന്നമ്മ</text><g transform="translate(560 50)"><circle r="16" fill="#fff" stroke="#c9c2b0"/><path d="M0 -11 L5 3 L0 0 L-5 3Z" fill="#1f4d3a"/><text y="-19" text-anchor="middle" class="ref">N</text></g></svg><figcaption>ഏകദേശ ഭൂപടം, അളവിലല്ല. സ്വർണ്ണ നിറത്തിലുള്ള പുള്ളികൾ പാപ്പന്റെ പെൺമക്കളും സഹോദരിയും ജീവിച്ച സ്ഥലങ്ങൾ.</figcaption></figure>
+<div class="side"><dl class="facts"><div><dt>ജില്ല</dt><dd>പത്തനംതിട്ട</dd></div><div><dt>താലൂക്ക്</dt><dd>തിരുവല്ല</dd></div><div><dt>അടുത്തുള്ള ടൗൺ</dt><dd>കോയിപ്രം</dd></div><div><dt>നദി</dt><dd>പമ്പ</dd></div></dl>
+<p>കുറിയന്നൂർ, ആറന്മുള, പത്തനംതിട്ട, മാവേലിക്കര എന്നിങ്ങനെ നമ്മുടെ കുടുംബകഥയിൽ വരുന്ന സ്ഥലങ്ങളെല്ലാം കുടുംബവീട്ടിൽ നിന്ന് അധികം ദൂരെയല്ല.</p></div>
+</div>
+<div class="heritage">
+<svg class="cross" viewBox="0 0 60 80" aria-hidden="true"><path d="M24 4h12v22h20v12H36v38H24V38H4V26h20z" fill="#c9952a"/></svg>
+<div>
+<div class="eyebrow">നമ്മുടെ പാരമ്പര്യം</div>
+<h3>വിശ്വാസത്തിൽ വേരൂന്നിയ ഒരു ക്രിസ്ത്യൻ കുടുംബം</h3>
+<p>കണ്ടംതോട്ടുകര ഒരു ക്രിസ്ത്യൻ കുടുംബമാണ്. തലമുറകളായി കൈമാറിവന്ന ക്രിസ്തീയ വിശ്വാസമാണ് ഈ കുടുംബത്തെ ഒന്നിച്ചുനിർത്തുന്നത്.</p>
+<p>കേരളത്തിലെ ഏറ്റവും പഴക്കമുള്ള ക്രിസ്ത്യൻ സമൂഹങ്ങളുടെ നാടാണ് മധ്യതിരുവിതാംകൂർ. യേശുക്രിസ്തുവിന്റെ ശിഷ്യനായ തോമാശ്ലീഹാ എ.ഡി. 52-ൽ കേരളത്തിൽ എത്തി സുവിശേഷം അറിയിച്ചു എന്നാണ് കേരള ക്രൈസ്തവരുടെ പാരമ്പര്യം. പമ്പയുടെ തീരത്തുള്ള ഈ നാട്ടിലെ പള്ളികളും വിശ്വാസജീവിതവും ആ നീണ്ട ചരിത്രത്തിന്റെ ഭാഗമാണ്.</p>
+<p class="church"><b>സി.എസ്.ഐ. സഭ</b>കണ്ടംതോട്ടുകര കുടുംബം സി.എസ്.ഐ. (ചർച്ച് ഓഫ് സൗത്ത് ഇന്ത്യ) സഭാംഗങ്ങളാണ്. 1816-ൽ തിരുവിതാംകൂറിലെത്തിയ സി.എം.എസ്. (ചർച്ച് മിഷനറി സൊസൈറ്റി) മിഷനിലാണ് മധ്യതിരുവിതാംകൂറിലെ ഈ സഭയുടെ വേരുകൾ. 1947-ൽ ദക്ഷിണേന്ത്യയിലെ പല സഭകൾ ഒന്നിച്ചുചേർന്നാണ് സി.എസ്.ഐ. രൂപംകൊണ്ടത്.</p>
+<ul class="names">
+<li><b>വർഗീസ്</b><span>ഗീവർഗീസ് (ജോർജ്) എന്ന വിശുദ്ധന്റെ പേര്. ഒന്നാം തലമുറ മുതൽ ഇന്നുവരെ എല്ലാ തലമുറയിലും ഉണ്ട്.</span></li>
+<li><b>ഉമ്മൻ</b><span>തോമസ് എന്ന പേരിന്റെ കേരള രൂപം.</span></li>
+<li><b>ഏബ്രഹാം, അന്നമ്മ, സാറാമ്മ, സൂസൻ</b><span>ബൈബിളിൽ നിന്നുള്ള പേരുകൾ, തലമുറകളിലൂടെ ആവർത്തിക്കുന്നു.</span></li>
+</ul>
+<p>വിദ്വാൻ കെ. വി. ജോസഫും വർഗീസ് ഭാഗവതരും കാണിക്കുന്നതുപോലെ, വിശ്വാസത്തോടൊപ്പം പഠിപ്പും സംഗീതവും ഈ കുടുംബത്തിന്റെ പാരമ്പര്യത്തിന്റെ ഭാഗമായിരുന്നു.</p>
+</div></div><div class="land"><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 34 L16 14 L26 26 L32 18 L46 34Z" fill="#7fa86a"/><g stroke="#4c6b3d" stroke-width="2"><path d="M14 30v-6M20 30v-6M26 30v-6M32 30v-6"/></g></svg><div><b>റബ്ബർ കുന്നുകൾ</b><span>റബ്ബർ വെച്ച ചെറിയ കുന്നുകൾ നിറഞ്ഞ ഇടനാട്.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44 C22 32 24 22 25 14" stroke="#8a5a2b" stroke-width="3" fill="none"/><path d="M25 14 C16 8 8 12 4 18 M25 14 C34 8 42 12 46 18 M25 14 C20 4 12 4 8 6 M25 14 C30 4 38 4 42 6" stroke="#3f8a4e" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>തെങ്ങിൻ തോപ്പുകൾ</b><span>എല്ലാ അതിരുകളിലും തെങ്ങുകൾ.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="30" width="44" height="12" rx="3" fill="#9cc58a"/><g stroke="#3f8a4e" stroke-width="2" stroke-linecap="round"><path d="M8 30v-12M14 30v-16M20 30v-10M26 30v-15M32 30v-11M38 30v-14"/></g><g fill="#d9b44a"><circle cx="14" cy="13" r="2"/><circle cx="26" cy="14" r="2"/><circle cx="38" cy="15" r="2"/></g></svg><div><b>പാടങ്ങളും തോടുകളും</b><span>താഴ്വാരങ്ങളിൽ നെൽപ്പാടങ്ങൾ, പമ്പയിലേക്ക് ഒഴുകുന്ന ചെറിയ തോടുകൾ.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 28 C14 34 34 34 46 24 L44 30 C34 38 14 38 4 32Z" fill="#3b2a1a"/><path d="M44 24 L46 10" stroke="#3b2a1a" stroke-width="2"/><path d="M46 10 l-7 3 l7 3z" fill="#c0392b"/><path d="M0 40 C10 36 20 44 30 40 S44 38 48 40" stroke="#5aa7c9" stroke-width="3" fill="none"/></svg><div><b>ആറന്മുളയും പമ്പയും</b><span>കുറച്ച് കിലോമീറ്റർ അകലെ, പള്ളിയോടങ്ങളുടെയും ഉത്രട്ടാതി വള്ളംകളിയുടെയും നാട്.</span></div></div></div>
+</div>
+<div data-l="en">
+<div class="eyebrow">Our home country</div>
+<h2>Where we come from</h2>
+<p class="lead">The Kandamthottukara family home is at <strong>Poovathoor</strong>, near Koipuram, in the Thiruvalla taluk of Pathanamthitta district, Kerala. From there the family spread across central Travancore.</p>
+<div class="homegrid">
+<figure class="mapcard"><svg class="map" viewBox="0 0 600 440" role="img" aria-label="Sketch map of Poovathoor and the places in the family story"><defs><pattern id="pd" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7h14M7 0v14" stroke="#9cc58a" stroke-width="1" opacity=".55"/></pattern>
+<radialGradient id="glow"><stop offset="0" stop-color="#c9952a" stop-opacity=".45"/><stop offset="1" stop-color="#c9952a" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="440" rx="18" fill="#eef3e4"/>
+<path d="M0 300 C80 280 120 330 200 320 S330 300 380 340 S520 400 600 380 V440 H0Z" fill="url(#pd)"/>
+<path d="M0 0 H600 V90 C520 70 470 120 400 95 S280 60 230 85 S90 70 0 100Z" fill="#dfe9cf"/>
+<g fill="#7fa86a" opacity=".55"><path d="M470 150 l9 -16 l9 16z"/><path d="M510 175 l9 -16 l9 16z"/><path d="M545 150 l9 -16 l9 16z"/><path d="M520 230 l9 -16 l9 16z"/><path d="M560 260 l9 -16 l9 16z"/><path d="M450 270 l9 -16 l9 16z"/><path d="M560 330 l9 -16 l9 16z"/><path d="M420 120 l9 -16 l9 16z"/><path d="M30 180 l9 -16 l9 16z"/><path d="M60 150 l9 -16 l9 16z"/><path d="M250 120 l9 -16 l9 16z"/><path d="M400 300 l9 -16 l9 16z"/></g><path class="river" d="M600 120 C560 125 520 128 480 137 S400 200 372 212 S330 226 300 226 S230 236 190 240 S120 222 90 226 S30 262 0 268" fill="none" stroke="#5aa7c9" stroke-width="7" stroke-linecap="round"/><text x="540" y="112" class="rv">Pampa</text><path d="M283 197 Q306.5 138 330 168" class="link"/><path d="M283 197 Q302.5 167 322 238" class="link"/><path d="M283 197 Q387.5 167 492 336" class="link"/><path d="M283 197 Q184.5 167 86 360" class="link"/><path d="M283 197 Q355.5 28 428 58" class="link"/><path d="M283 197 Q150 330 40 425" class="link"/><text x="14" y="420" class="far">← Thiruvananthapuram (Vidwan K. V. Joseph)</text><circle cx="129" cy="122" r="3.5" fill="#8a958d"/><text x="136" y="126" class="ref">Thiruvalla</text><circle cx="190" cy="262" r="3.5" fill="#8a958d"/><text x="197" y="266" class="ref">Chengannur</text><circle cx="372" cy="206" r="3.5" fill="#8a958d"/><text x="380" y="224" class="ref">Kozhencherry</text><circle cx="283" cy="197" r="34" fill="url(#glow)"/><circle cx="283" cy="197" r="9" fill="#1f4d3a" stroke="#fff" stroke-width="3"/><path d="M275 183 l8 -8 l8 8z" fill="#b5462e"/><text x="269" y="193" text-anchor="end" class="home">Poovathoor</text><text x="269" y="211" text-anchor="end" class="who">Family home · Thankamma</text><circle cx="330" cy="168" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="342" y="166" text-anchor="start" class="pl">Kuriyannoor</text><text x="342" y="182" text-anchor="start" class="who">Chinnamma</text><circle cx="322" cy="238" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="334" y="236" text-anchor="start" class="pl">Aranmula</text><text x="334" y="252" text-anchor="start" class="who">Ponnamma</text><circle cx="492" cy="336" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="480" y="334" text-anchor="end" class="pl">Pathanamthitta</text><text x="480" y="350" text-anchor="end" class="who">Pennamma</text><circle cx="86" cy="360" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="98" y="358" text-anchor="start" class="pl">Mavelikkara</text><text x="98" y="374" text-anchor="start" class="who">Saramma</text><circle cx="428" cy="58" r="6.5" fill="#c9952a" stroke="#fff" stroke-width="2.5"/><text x="416" y="56" text-anchor="end" class="pl">Perumpatti</text><text x="416" y="72" text-anchor="end" class="who">K. A. Annamma</text><g transform="translate(560 50)"><circle r="16" fill="#fff" stroke="#c9c2b0"/><path d="M0 -11 L5 3 L0 0 L-5 3Z" fill="#1f4d3a"/><text y="-19" text-anchor="middle" class="ref">N</text></g></svg><figcaption>Sketch map, not to scale. Gold dots mark where Pappan's daughters and sister lived.</figcaption></figure>
+<div class="side"><dl class="facts"><div><dt>District</dt><dd>Pathanamthitta</dd></div><div><dt>Taluk</dt><dd>Thiruvalla</dd></div><div><dt>Nearest town</dt><dd>Koipuram</dd></div><div><dt>River</dt><dd>Pampa</dd></div></dl>
+<p>The places that run through our family's story, such as Kuriyannoor, Aranmula, Pathanamthitta and Mavelikkara, are all within a short journey of the family home.</p></div>
+</div>
+<div class="heritage">
+<svg class="cross" viewBox="0 0 60 80" aria-hidden="true"><path d="M24 4h12v22h20v12H36v38H24V38H4V26h20z" fill="#c9952a"/></svg>
+<div>
+<div class="eyebrow">Our heritage</div>
+<h3>A Christian family, rooted in faith</h3>
+<p>The Kandamthottukara family is a Christian family. The Christian faith, handed down from generation to generation, is what has held the family together.</p>
+<p>Central Travancore is home to some of the oldest Christian communities in Kerala. By the tradition of Kerala's Christians, St Thomas the Apostle, a disciple of Jesus Christ, reached Kerala in AD 52 and preached the Gospel. The churches and the life of faith in this land along the Pampa are part of that long history.</p>
+<p class="church"><b>Church of South India</b>The Kandamthottukara family belongs to the CSI, the Church of South India. In central Travancore the church has its roots in the CMS (Church Missionary Society) mission, which came to Travancore in 1816. The CSI itself was formed in 1947, when several churches of South India came together as one.</p>
+<ul class="names">
+<li><b>Varghese</b><span>The name of St George (Geevarghese). It appears in every generation, from the first to today.</span></li>
+<li><b>Oommen</b><span>The Kerala form of the name Thomas.</span></li>
+<li><b>Abraham, Annamma, Saramma, Susan</b><span>Names from the Bible that return generation after generation.</span></li>
+</ul>
+<p>As Vidwan K. V. Joseph and Varghese Bhagavathar show, learning and music stood alongside faith in the family's tradition.</p>
+</div></div><div class="land"><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 34 L16 14 L26 26 L32 18 L46 34Z" fill="#7fa86a"/><g stroke="#4c6b3d" stroke-width="2"><path d="M14 30v-6M20 30v-6M26 30v-6M32 30v-6"/></g></svg><div><b>Rubber hills</b><span>Midland country of low hills planted with rubber.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44 C22 32 24 22 25 14" stroke="#8a5a2b" stroke-width="3" fill="none"/><path d="M25 14 C16 8 8 12 4 18 M25 14 C34 8 42 12 46 18 M25 14 C20 4 12 4 8 6 M25 14 C30 4 38 4 42 6" stroke="#3f8a4e" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><b>Coconut palms</b><span>Coconut palms along every boundary.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="30" width="44" height="12" rx="3" fill="#9cc58a"/><g stroke="#3f8a4e" stroke-width="2" stroke-linecap="round"><path d="M8 30v-12M14 30v-16M20 30v-10M26 30v-15M32 30v-11M38 30v-14"/></g><g fill="#d9b44a"><circle cx="14" cy="13" r="2"/><circle cx="26" cy="14" r="2"/><circle cx="38" cy="15" r="2"/></g></svg><div><b>Paddy and streams</b><span>Paddy fields in the valleys and small streams flowing to the Pampa.</span></div></div><div class="tile"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 28 C14 34 34 34 46 24 L44 30 C34 38 14 38 4 32Z" fill="#3b2a1a"/><path d="M44 24 L46 10" stroke="#3b2a1a" stroke-width="2"/><path d="M46 10 l-7 3 l7 3z" fill="#c0392b"/><path d="M0 40 C10 36 20 44 30 40 S44 38 48 40" stroke="#5aa7c9" stroke-width="3" fill="none"/></svg><div><b>Aranmula and the Pampa</b><span>A few kilometres away: home of the palliyodam snake boats and the Uthrattathi boat race.</span></div></div></div>
+</div>
+</div></section>
+<section id="names" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>നമ്മുടെ പേരുകളുടെ രീതി</h2>
+<p>കേരളത്തിലെ പല കുടുംബങ്ങളെയും പോലെ, പഴയ തലമുറകളുടെ പേരിന് മുന്നിൽ രണ്ട് ഇനീഷ്യലുകൾ ഉണ്ട്. ആദ്യത്തെ <b>K</b> വീട്ടുപേരായ <b>കണ്ടംതോട്ടുകര</b>യെ കുറിക്കുന്നു. രണ്ടാമത്തേത് അപ്പന്റെ പേരിന്റെ ആദ്യ അക്ഷരമാണ്. അങ്ങനെ നോക്കിയാൽ, ട്രീയിലെ ഓരോ പേരും ആ ആളുടെ അപ്പൻ ആരാണെന്ന് പറഞ്ഞുതരും.</p>
+<div class="initials">
+<div><b>K. V.</b><span>കണ്ടംതോട്ടുകര · <i>വർഗീസിന്റെ</i> മകൻ. കെ. വി. ഉമ്മൻ, വിദ്വാൻ കെ. വി. ജോസഫ്, കെ. വി. വർഗീസ് എന്നിവർ ഉപയോഗിച്ചത്.</span></div>
+<div><b>K. O.</b><span>കണ്ടംതോട്ടുകര · <i>ഉമ്മന്റെ</i> മകൻ. കെ. ഒ. വർഗീസ്, കെ. ഒ. ഏബ്രഹാം എന്നിവർ ഉപയോഗിച്ചത്.</span></div>
+</div>
+<p>പേരുകൾ തലമുറകളിലൂടെ ആവർത്തിക്കുന്നുമുണ്ട്: ഒന്നാം തലമുറ മുതൽ ഇന്നുവരെ എല്ലാ തലമുറയിലും ഒരു വർഗീസ് ഉണ്ട്. അന്നമ്മ, സാറാമ്മ, സൂസൻ എന്നീ പേരുകളും വീണ്ടും വീണ്ടും വരുന്നു. പലരെയും വീട്ടിൽ പാപ്പൻ, കുഞ്ഞുഞ്ഞൂട്ടി, ഓമന, രവി എന്നിങ്ങനെ വേറൊരു ചെറിയ പേരിലാണ് വിളിക്കുന്നത്. ട്രീയിൽ രണ്ട് പേരുകളും കൊടുത്തിട്ടുണ്ട്.</p>
+</div>
+<div data-l="en">
+<h2>How our names work</h2>
+<p>Like many Kerala families, the older generations carry two initials before their name. The first, <b>K</b>, stands for the family house name, <b>Kandamthottukara</b>. The second is the first letter of the father's name. Read that way, every name in the tree tells you who the person's father was.</p>
+<div class="initials">
+<div><b>K. V.</b><span>Kandamthottukara · son of <i>Varghese</i>. Used by K. V. Oommen, Vidwan K. V. Joseph and K. V. Varghese.</span></div>
+<div><b>K. O.</b><span>Kandamthottukara · son of <i>Oommen</i>. Used by K. O. Varghese and K. O. Abraham.</span></div>
+</div>
+<p>Names also repeat across the generations: Varghese appears in every generation from the first to today, and Annamma, Saramma and Susan come back again and again. Many people are also known at home by a different, shorter name, such as Pappan, Kunjunjootty, Omana or Ravi, and the tree records both.</p>
+</div>
+</div></section>
+<section id="g1" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>ഒന്നാം തലമുറ · തുടക്കം</h2>
+<div class="gen"><div class="yr">ഏകദേശം 1865</div><div class="rail">
+<p>നമുക്ക് അറിയാവുന്ന ഏറ്റവും പഴയ ദമ്പതികൾ <b>കണ്ടംതോട്ടുകര വർഗീസ് വർഗീസും</b> ഭാര്യ <b>അന്നമ്മയുമാണ്</b>. കണ്ടംതോട്ടുകര കുടുംബപരമ്പര ഇവരിൽ നിന്ന് തുടങ്ങുന്ന ജെനിയിലെ കുടുംബരേഖയിൽ നിന്നാണ് ഈ പേരുകൾ കിട്ടിയത്. ഇവരുടെ കൃത്യമായ വർഷങ്ങൾ ഇതുവരെ അറിയില്ല. ഇവിടെ കൊടുത്ത വർഷം പിന്നീടുള്ള തലമുറകൾ വെച്ചുള്ള ഏകദേശ കണക്കാണ്.</p>
+<ul class="people"><li>വർഗീസ് വർഗീസ് †</li><li>അന്നമ്മ †</li></ul>
+</div></div>
+</div>
+<div data-l="en">
+<h2>Generation 1 · The beginning</h2>
+<div class="gen"><div class="yr">c. 1865</div><div class="rail">
+<p>The oldest couple we know of are <b>Kandamthottukara Varghese Varghese</b> and his wife <b>Annamma</b>. Their names come from the family record on Geni, which starts the Kandamthottukara line with them. We do not yet know their exact years; the date here is an estimate from the generations that follow.</p>
+<ul class="people"><li>Varghese Varghese †</li><li>Annamma †</li></ul>
+</div></div>
+</div>
+</div></section>
+<section id="g2" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>രണ്ടാം തലമുറ · പാപ്പനും സഹോദരങ്ങളും</h2>
+<div class="gen"><div class="yr">ഏകദേശം 1895</div><div class="rail">
+<p>വർഗീസ് വർഗീസിന്റെയും അന്നമ്മയുടെയും മകൻ <b>കെ. വി. ഉമ്മൻ</b>, വീട്ടിൽ <b>പാപ്പച്ചൻ</b> അല്ലെങ്കിൽ <b>പാപ്പൻ</b>, പൂവത്തൂരിൽ കുടുംബം മുന്നോട്ട് കൊണ്ടുപോയി. അദ്ദേഹത്തിന്റെ ഭാര്യയുടെ പേര് ഇതുവരെ രേഖപ്പെടുത്തിയിട്ടില്ല.</p>
+<p>അദ്ദേഹത്തിന്റെ സഹോദരങ്ങൾ കേരളത്തിന്റെ പല ഭാഗങ്ങളിലേക്ക് പോയി. അവരുടെ സ്ഥാനപ്പേരുകൾ പഠിപ്പിന്റെയും സംഗീതത്തിന്റെയും ജീവിതങ്ങളിലേക്ക് സൂചന തരുന്നു. <b>വിദ്വാൻ കെ. വി. ജോസഫ്</b> തിരുവനന്തപുരത്ത് താമസിച്ചു; പണ്ഡിതന്മാർക്ക് നൽകുന്ന സ്ഥാനപ്പേരാണ് "വിദ്വാൻ". <b>കെ. വി. വർഗീസ്</b> <b>വർഗീസ് ഭാഗവതർ</b> എന്നാണ് അറിയപ്പെട്ടത്; ശാസ്ത്രീയ സംഗീതം പാടുന്നവരുടെ സ്ഥാനപ്പേരാണ് "ഭാഗവതർ". <b>കെ. എ. അന്നമ്മ</b> പെരുമ്പട്ടിയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു. പേര് "Mavi…" എന്ന് തുടങ്ങുന്ന ഒരു സഹോദരനോ സഹോദരിയോ കൂടി ഉണ്ടെന്ന് കുടുംബരേഖ കാണിക്കുന്നു; ആരാണെന്ന് ഇനിയും കണ്ടെത്തണം.</p>
+<ul class="people"><li>കെ. വി. ഉമ്മൻ (പാപ്പൻ) †</li><li>വിദ്വാൻ കെ. വി. ജോസഫ് † <span>തിരുവനന്തപുരം</span></li><li>കെ. വി. വർഗീസ് (വർഗീസ് ഭാഗവതർ) †</li><li>കെ. എ. അന്നമ്മ † <span>പെരുമ്പട്ടി</span></li><li>ഒരാൾ കൂടി, പേര് അറിയില്ല †</li></ul>
+</div></div>
+</div>
+<div data-l="en">
+<h2>Generation 2 · Pappan and his brothers and sisters</h2>
+<div class="gen"><div class="yr">c. 1895</div><div class="rail">
+<p>Varghese Varghese and Annamma's son <b>K. V. Oommen</b>, called <b>Pappachan</b> or <b>Pappan</b> at home, carried the family on at Poovathoor. His wife's name is not yet recorded.</p>
+<p>His brothers and sisters spread out across Kerala, and their titles hint at lives of learning and music. <b>Vidwan K. V. Joseph</b> lived in Thiruvananthapuram; "Vidwan" is the title given to a learned scholar. <b>K. V. Varghese</b> was known as <b>Varghese Bhagavathar</b>; "Bhagavathar" is the title of a singer of classical music. <b>K. A. Annamma</b> was associated with Perumpatti. The family record also shows one more brother or sister whose name begins "Mavi…", still to be identified.</p>
+<ul class="people"><li>K. V. Oommen (Pappan) †</li><li>Vidwan K. V. Joseph † <span>Thiruvananthapuram</span></li><li>K. V. Varghese (Varghese Bhagavathar) †</li><li>K. A. Annamma † <span>Perumpatti</span></li><li>One more, name not known †</li></ul>
+</div></div>
+</div>
+</div></section>
+<section id="g3" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>മൂന്നാം തലമുറ · പാപ്പന്റെ ഏഴ് മക്കൾ</h2>
+<div class="gen"><div class="yr">1915–1932</div><div class="rail">
+<p>പാപ്പന് ഏഴ് മക്കൾ ഉണ്ടായിരുന്നു: അഞ്ച് പെൺമക്കളും രണ്ട് ആൺമക്കളും. പെൺമക്കളെ അവരുടെ പേരിനോട് ചേർന്ന സ്ഥലങ്ങൾ വെച്ചാണ് ഓർക്കുന്നത്. ആ സ്ഥലങ്ങൾ ഒരുമിച്ച് മധ്യതിരുവിതാംകൂറിലുടനീളമുള്ള കുടുംബത്തിന്റെ ഒരു ഭൂപടം വരയ്ക്കുന്നു.</p>
+<ul class="people"><li>ചിന്നമ്മ † <span>കുറിയന്നൂർ</span></li><li>തങ്കമ്മ † <span>പൂവത്തൂർ</span></li><li>പൊന്നമ്മ † <span>ആറന്മുള</span></li><li>കെ. ഒ. വർഗീസ് †</li><li>പെണ്ണമ്മ † <span>പത്തനംതിട്ട</span></li><li>സാറാമ്മ † <span>മാവേലിക്കര</span></li><li>കെ. ഒ. ഏബ്രഹാം (കുഞ്ഞുഞ്ഞൂട്ടി) †</li></ul>
+<h3>കെ. ഒ. വർഗീസും സോസമ്മയും</h3>
+<p>നാലാമത്തെ മകനായ <b>കെ. ഒ. വർഗീസ്</b> ജനിച്ചത് <b>1923</b>-ലാണ്; നമ്മുടെ പഴയ രേഖകളിലെ ഉറപ്പുള്ള ഒരേയൊരു തീയതി. ഭാര്യ <b>സോസമ്മ വർഗീസുമൊത്ത്</b> അദ്ദേഹം പൂവത്തൂരിൽ അഞ്ച് മക്കളെ വളർത്തി: രമണി, റെജി, റൂബി, റോയ്, പിന്നെ ഇളയവനായ രവി എന്ന് വിളിക്കുന്ന വർഗീസ് വർഗീസ്.</p>
+<h3>കെ. ഒ. ഏബ്രഹാമും ചെല്ലമ്മയും</h3>
+<p>ഏഴുപേരിൽ ഏറ്റവും ഇളയ <b>കെ. ഒ. ഏബ്രഹാമിനെ</b> എല്ലാവരും <b>കുഞ്ഞുഞ്ഞൂട്ടി</b> എന്നാണ് വിളിച്ചിരുന്നത്. അദ്ദേഹത്തിനും ഭാര്യ <b>ചെല്ലമ്മയ്ക്കും</b> നാല് മക്കൾ: ഐവി, മോട്ടി, മാട്ടി, സിവി.</p>
+<p>ഈ തലമുറയിലും അതിന് മുമ്പുള്ള രണ്ട് തലമുറകളിലും ഉള്ള എല്ലാവരും ഇന്ന് നമ്മോടൊപ്പമില്ല.</p>
+</div></div>
+</div>
+<div data-l="en">
+<h2>Generation 3 · Seven children of Pappan</h2>
+<div class="gen"><div class="yr">1915–1932</div><div class="rail">
+<p>Pappan had seven children: five daughters and two sons. The daughters are remembered by the places linked with their names, which together draw a map of the family across central Travancore.</p>
+<ul class="people"><li>Chinnamma † <span>Kuriyannoor</span></li><li>Thankamma † <span>Poovathoor</span></li><li>Ponnamma † <span>Aranmula</span></li><li>K. O. Varghese †</li><li>Pennamma † <span>Pathanamthitta</span></li><li>Saramma † <span>Mavelikkara</span></li><li>K. O. Abraham (Kunjunjootty) †</li></ul>
+<h3>K. O. Varghese and Sosamma</h3>
+<p>The fourth child, <b>K. O. Varghese</b>, was born in <b>1923</b>, the one firm date in our early record. With his wife <b>Sosamma Varghese</b> he raised five children at Poovathoor: Ramani, Reji, Ruby, Roy and the youngest, Varghese Varghese, known as Ravi.</p>
+<h3>K. O. Abraham and Chellamma</h3>
+<p>The youngest of the seven, <b>K. O. Abraham</b>, was known to everyone as <b>Kunjunjootty</b>. He and his wife <b>Chellamma</b> had four children: Ivy, Motty, Matty and Sivy.</p>
+<p>Everyone in this generation, and in the two before it, has now passed away.</p>
+</div></div>
+</div>
+</div></section>
+<section id="g4" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>നാലാം തലമുറ · ഇന്നത്തെ മുതിർന്നവർ</h2>
+<div class="gen"><div class="yr">ഏകദേശം 1948–1964</div><div class="rail">
+<h3>കെ. ഒ. വർഗീസിന്റെയും സോസമ്മയുടെയും മക്കൾ</h3>
+<ul class="people"><li>രമണി <span>ഭർത്താവ് തമ്പി †</span></li><li>റെജി <span>ഭാര്യ എലിസബത്ത് (ഓമന) †</span></li><li>റൂബി <span>ഭർത്താവ് പാപ്പച്ചൻ</span></li><li>റോയ്</li><li>വർഗീസ് വർഗീസ് (രവി) <span>ഭാര്യ ആലീസ് വർഗീസ്</span></li></ul>
+<h3>കെ. ഒ. ഏബ്രഹാമിന്റെയും ചെല്ലമ്മയുടെയും മക്കൾ</h3>
+<ul class="people"><li>ഐവി</li><li>മോട്ടി †</li><li>മാട്ടി †</li><li>സിവി</li></ul>
+<p>പൂവത്തൂരിലെ പഴയ വീടിനെ ഇന്നത്തെ കുടുംബങ്ങളുമായി ബന്ധിപ്പിക്കുന്ന തലമുറയാണിത്. അവരുടെ കഥകളും ജോലികളും യാത്രകളുമാണ് ഈ ചരിത്രത്തിൽ ഇനി എഴുതാനുള്ള അടുത്ത ഭാഗം.</p>
+</div></div>
+</div>
+<div data-l="en">
+<h2>Generation 4 · Today's elders</h2>
+<div class="gen"><div class="yr">c. 1948–1964</div><div class="rail">
+<h3>Children of K. O. Varghese and Sosamma</h3>
+<ul class="people"><li>Ramani <span>married Thampi †</span></li><li>Reji <span>married Elizabeth (Omana) †</span></li><li>Ruby <span>married Pappachan</span></li><li>Roy</li><li>Varghese Varghese (Ravi) <span>married Alice Varghese</span></li></ul>
+<h3>Children of K. O. Abraham and Chellamma</h3>
+<ul class="people"><li>Ivy</li><li>Motty †</li><li>Matty †</li><li>Sivy</li></ul>
+<p>This is the generation that links the old house at Poovathoor with the families of today. Their stories, careers and moves are the next part of this history to write.</p>
+</div></div>
+</div>
+</div></section>
+<section id="g5" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>അഞ്ചാം തലമുറ · നമ്മുടെ തലമുറ</h2>
+<div class="gen"><div class="yr">ഏകദേശം 1972–1994</div><div class="rail">
+<ul class="people"><li>ഷീബ <span>രമണിയുടെ മകൾ</span></li><li>ഷീന <span>രമണിയുടെ മകൾ</span></li><li>സൂസൻ <span>റെജിയുടെ മക്കൾ</span></li><li>ആൻ <span>റെജിയുടെ മക്കൾ</span></li><li>റിജു <span>റൂബിയുടെ മക്കൾ</span></li><li>റിട്ടി <span>റൂബിയുടെ മക്കൾ</span></li><li>രഞ്ജിത്ത് വർഗീസ് <span>രവിയുടെ മകൻ</span></li><li>രേണു സൂസൻ വർഗീസ് <span>രവിയുടെ മകൾ</span></li></ul>
+<p>2026 ഡിസംബറിൽ രവിയുടെയും ആലീസിന്റെയും മകൻ <b>രഞ്ജിത്ത് വർഗീസ്</b> <b>ഷിജി തോമസിനെ</b> വിവാഹം കഴിച്ചു. സഹോദരി <b>രേണു സൂസൻ വർഗീസിന്റെ</b> വിവാഹം ഉടനെയുണ്ട്. കുടുംബവൃക്ഷം ഇനിയും വളരുകയാണ്.</p>
+</div></div>
+<p class="note">കെ. ഒ. വർഗീസിന്റെ 1923 എന്ന ജനനവർഷം ഒഴികെ, ഈ പേജിലെ വർഷങ്ങളെല്ലാം ഓരോ തലമുറയ്ക്കും ഏകദേശം 25 മുതൽ 30 വർഷം വരെ എന്ന കണക്കിൽ ഊഹിച്ചതാണ്. കുടുംബാംഗങ്ങൾ ശരിയായ തീയതികൾ പറഞ്ഞുതരുന്ന മുറയ്ക്ക് അവ മാറ്റും.</p>
+</div>
+<div data-l="en">
+<h2>Generation 5 · Our generation</h2>
+<div class="gen"><div class="yr">c. 1972–1994</div><div class="rail">
+<ul class="people"><li>Sheeba <span>Ramani's daughter</span></li><li>Sheena <span>Ramani's daughter</span></li><li>Susan <span>Reji's child</span></li><li>Ann <span>Reji's child</span></li><li>Riju <span>Ruby's child</span></li><li>Ritty <span>Ruby's child</span></li><li>Renjith Varghese <span>Ravi's son</span></li><li>Renu Susan Varghese <span>Ravi's daughter</span></li></ul>
+<p>In December 2026 <b>Renjith Varghese</b>, son of Ravi and Alice, married <b>Shiji Thomas</b>, and his sister <b>Renu Susan Varghese</b>'s wedding is coming soon. The family tree continues to grow.</p>
+</div></div>
+<p class="note">Except for K. O. Varghese's birth in 1923, the years on this page are estimates worked out from each generation, about 25 to 30 years apart. They will be replaced with real dates as the family shares them.</p>
+</div>
+</div></section>
+<section id="todo" class="band"><div class="wrap">
+<div data-l="ml">
+<h2>ഇനി അറിയേണ്ടത്</h2>
+<p>ഈ ചരിത്രം ഒരു തുടക്കം മാത്രമാണ്. ഇവയിൽ ഏതെങ്കിലും അറിയാമെങ്കിൽ പറഞ്ഞുതരിക, ചേർക്കാം:</p>
+<ul class="todo">
+<li>കെ. വി. ഉമ്മന്റെ (പാപ്പന്റെ) ഭാര്യയുടെ പേര്</li>
+<li>വർഗീസ് വർഗീസിന്റെയും അന്നമ്മയുടെയും അഞ്ചാമത്തെ മകന്റെയോ മകളുടെയോ പേര്, അഞ്ചുപേരുടെയും ക്രമം</li>
+<li>വിദ്വാൻ കെ. വി. ജോസഫ്, വർഗീസ് ഭാഗവതർ, കെ. എ. അന്നമ്മ എന്നിവരുടെ കുടുംബങ്ങൾ</li>
+<li>ചിന്നമ്മ, തങ്കമ്മ, പൊന്നമ്മ, പെണ്ണമ്മ, സാറാമ്മ എന്നിവരുടെ ഭർത്താക്കന്മാരും മക്കളും</li>
+<li>ഐവിയുടെയും സിവിയുടെയും കുടുംബങ്ങൾ; ഷീബ, ഷീന, സൂസൻ, ആൻ, റിജു, റിട്ടി എന്നിവരുടെ കുടുംബങ്ങൾ</li>
+<li>ജനനം, വിവാഹം, മരണം എന്നിവയുടെ ശരിയായ തീയതികൾ, പഴയ ഫോട്ടോകൾ</li>
+<li>കഥകൾ: കുടുംബം എങ്ങനെ പൂവത്തൂരിൽ എത്തി, പഴയ വീട് എങ്ങനെയായിരുന്നു, കാരണവന്മാരുടെ ഓർമ്മകൾ</li>
+</ul>
+</div>
+<div data-l="en">
+<h2>Still to find out</h2>
+<p>This history is just the beginning. If you know any of these, please share them so they can be added:</p>
+<ul class="todo">
+<li>The name of K. V. Oommen (Pappan)'s wife</li>
+<li>The name of the fifth child of Varghese Varghese and Annamma, and the order of all five</li>
+<li>The families of Vidwan K. V. Joseph, Varghese Bhagavathar and K. A. Annamma</li>
+<li>The husbands and children of Chinnamma, Thankamma, Ponnamma, Pennamma and Saramma</li>
+<li>The families of Ivy and Sivy, and of Sheeba, Sheena, Susan, Ann, Riju and Ritty</li>
+<li>Real dates of birth, marriage and passing, and old photographs</li>
+<li>Stories: how the family came to Poovathoor, what the old house was like, and the memories of the elders</li>
+</ul>
+</div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap"><span data-l="ml">കണ്ടംതോട്ടുകര കുടുംബം · പൂവത്തൂർ, പത്തനംതിട്ട, കേരളം · </span><span data-l="en">Kandamthottukara family · Poovathoor, Pathanamthitta, Kerala · </span><a href="index.html" style="color:inherit"><span data-l="ml">ഫാമിലി ട്രീയിലേക്ക് മടങ്ങുക</span><span data-l="en">Back to the family tree</span></a><div class="credit">© 2026 Designed and Developed by Renjith Varghese</div></div></footer>
+<script>
+{const set=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;document.getElementById("b-ml").setAttribute("aria-pressed",l==="ml");document.getElementById("b-en").setAttribute("aria-pressed",l==="en");try{localStorage.setItem("fhlang",l)}catch(e){}};
+document.getElementById("b-ml").onclick=()=>set("ml");document.getElementById("b-en").onclick=()=>set("en");
+set(document.documentElement.dataset.lang==="en"?"en":"ml");}
+</script>
+</body>
+</html>
